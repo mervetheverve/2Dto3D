@@ -1,1 +1,21 @@
-Something I always wanted was a drag and drop place to put 2D photos and make them into 3D printable files.
+# 2D to 3D Photo Starter
+
+This repo now includes a simple Flask app that turns a 2D photo into a 3D printable STL by converting brightness into height.
+Use this as a baseline before wiring in AI depth tools like Sora or Gemini.
+
+## Quick start
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python app.py
+```
+
+Then open `http://localhost:8000` and drop in an image to download an STL.
+
+## Notes
+
+- Brighter pixels become taller surfaces.
+- Adjust height/scale controls to match your printer size.
+- The output is a solid mesh suitable for slicing in Creality Print or OrcaSlicer.
